@@ -1,6 +1,6 @@
 package io.paulreitz.arcaneforge;
 
-import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
+import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
@@ -44,7 +44,7 @@ public class ModItems {
     }
 
     public static void register() {
-        CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.INGREDIENTS).register(output -> {
+        ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.INGREDIENTS).register(output -> {
             output.accept(ARCANE_COPPER_ROD);
             output.accept(ARCANE_BINDING_AGENT);
             output.accept(SHARD_OF_WARPED_FOREST);

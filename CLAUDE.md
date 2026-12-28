@@ -2,15 +2,15 @@
 
 ## Project Overview
 
-**ArcaneForge** is a Fabric mod for Minecraft 26.3 that replaces the RNG-heavy enchanting grind with a deterministic, quest-inspired crafting system (inspired by Guild Wars 2's Legendary gear). It also adds Nether Shards as a crafting path to Ancient Debris. Design notes: `design/`.
+**ArcaneForge** is a Fabric mod for Minecraft 1.21.11 that replaces the RNG-heavy enchanting grind with a deterministic, quest-inspired crafting system (inspired by Guild Wars 2's Legendary gear). It also adds Nether Shards as a crafting path to Ancient Debris. Design notes: `design/`.
 
 - **Mod ID**: `arcane-forge`
 - **Package root**: `io.paulreitz.arcaneforge`
-- **Java**: 25
-- **Minecraft**: 26.3 (unobfuscated — no mappings)
-- **Fabric Loader**: 0.20.1 in dev (`fabric.mod.json` requires >= 0.19.5)
-- **Fabric API**: 0.169.0+26.3
-- **Loom**: `net.fabricmc.fabric-loom` 1.17 (the non-remapping plugin), Gradle 9.6.0
+- **Java**: 21
+- **Minecraft**: 1.21.11 (obfuscated — official Mojang mappings). This is the older branch; changes start on `26.3`
+- **Fabric Loader**: 0.19.2
+- **Fabric API**: 0.141.4+1.21.11
+- **Loom**: `net.fabricmc.fabric-loom-remap` 1.17 (the remapping plugin; mod dependencies use `modImplementation`), Gradle 9.6.0
 - **License**: All rights reserved (may be opened up later)
 
 Paul designs, balances and tests in game; Claude writes the code. Paul builds with `./gradlew build` on his PC.
@@ -58,14 +58,14 @@ src/
 ./gradlew runDatagenClient   # datagen entrypoint is empty for now
 ```
 
-## Code reference (26.x names)
+## Code reference (1.21.11, Mojang names)
 
 | Concept | Use |
 |---|---|
 | Item / properties | `net.minecraft.world.item.Item`, `Item.Properties` |
 | Registries | `BuiltInRegistries.ITEM`, `Registries.ITEM`, `net.minecraft.core.Registry` |
 | Ids | `Identifier.fromNamespaceAndPath(ns, path)` (`net.minecraft.resources.Identifier`) |
-| Creative tab event | `CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.INGREDIENTS).register(output -> output.accept(item))` — package `net.fabricmc.fabric.api.creativetab.v1` (was `ItemGroupEvents.modifyEntriesEvent` before 26.1) |
+| Creative tab event | `ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.INGREDIENTS).register(output -> output.accept(item))` — package `net.fabricmc.fabric.api.itemgroup.v1` (renamed to `CreativeModeTabEvents.modifyOutputEvent` in 26.1) |
 | Item id | `Item.Properties` **must** have `.setId(ResourceKey)` or registration throws `Item id not set` |
 
 Registration pattern (see `ModItems.java`):
