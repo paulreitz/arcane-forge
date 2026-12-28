@@ -124,6 +124,7 @@ Add a line to `src/client/resources/assets/arcane-forge/lang/en_us.json`:
 
 - [ ] `ModItems.java` — new field + `output.accept()` in `register()`
 - [ ] `data/arcane-forge/recipe/<id>.json` — crafting recipe
+- [ ] `data/arcane-forge/advancement/recipes/misc/<id>.json` — recipe book unlock (not for enchanted books)
 - [ ] `assets/arcane-forge/items/<id>.json` — item definition
 - [ ] `assets/arcane-forge/models/item/<id>.json` — item model
 - [ ] `assets/arcane-forge/textures/item/<id>.png` — texture
