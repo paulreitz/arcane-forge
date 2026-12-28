@@ -65,6 +65,11 @@ tasks.withType(JavaCompile).configureEach {
 java {
 	withSourcesJar()
 
+	// Build and run with Java 25, even if the terminal uses an older one. Gradle finds an installed copy.
+	toolchain {
+		languageVersion = JavaLanguageVersion.of(25)
+	}
+
 	sourceCompatibility = JavaVersion.VERSION_25
 	targetCompatibility = JavaVersion.VERSION_25
 }
