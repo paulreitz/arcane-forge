@@ -85,6 +85,7 @@ private static Item register(String id, Item.Properties properties) {
 - Tags: `data/arcane-forge/tags/item/<tag>.json` (singular `item`). `tags/items/` is silently ignored.
 - Enchanted-book results use `"components": {"minecraft:stored_enchantments": {"minecraft:<id>": <level>}}`. Curse ids are `binding_curse` and `vanishing_curse`. Only vanilla enchantment ids work — check new ones exist.
 - Item models need two files: `items/<id>.json` (`{"model": {"type": "minecraft:model", "model": "arcane-forge:item/<id>"}}`) and `models/item/<id>.json` (`parent: item/generated`, `layer0: arcane-forge:item/<id>`).
+- Recipe book unlocks: `data/arcane-forge/advancement/recipes/misc/<id>.json`, one per item recipe. An item unlocks once the player has had an Arcane Copper Rod **and** its key ingredient. Enchanted books have none on purpose (too many popups). Don't add the vanilla `has_the_recipe` criterion: its field is `recipe` in 1.21.11 and `recipes` in 26.3, and leaving it out keeps the files the same on every branch.
 - See `RECIPE_GUIDE.md` for the step-by-step checklist when adding an item.
 
 ## Current recipes (as implemented)

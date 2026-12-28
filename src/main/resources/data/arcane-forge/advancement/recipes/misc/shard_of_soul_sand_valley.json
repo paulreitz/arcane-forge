@@ -1,0 +1,38 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_arcane_copper_rod": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "arcane-forge:arcane_copper_rod"
+          }
+        ]
+      }
+    },
+    "has_soul_sand": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:soul_sand"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_arcane_copper_rod"
+    ],
+    [
+      "has_soul_sand"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "arcane-forge:shard_of_soul_sand_valley"
+    ]
+  }
+}

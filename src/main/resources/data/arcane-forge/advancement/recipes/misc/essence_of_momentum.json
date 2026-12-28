@@ -1,0 +1,38 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_arcane_copper_rod": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "arcane-forge:arcane_copper_rod"
+          }
+        ]
+      }
+    },
+    "has_rabbit_foot": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:rabbit_foot"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_arcane_copper_rod"
+    ],
+    [
+      "has_rabbit_foot"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "arcane-forge:essence_of_momentum"
+    ]
+  }
+}

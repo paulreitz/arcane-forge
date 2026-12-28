@@ -1,0 +1,38 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_arcane_copper_rod": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "arcane-forge:arcane_copper_rod"
+          }
+        ]
+      }
+    },
+    "has_warped_wart_block": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:warped_wart_block"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_arcane_copper_rod"
+    ],
+    [
+      "has_warped_wart_block"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "arcane-forge:shard_of_warped_forest"
+    ]
+  }
+}

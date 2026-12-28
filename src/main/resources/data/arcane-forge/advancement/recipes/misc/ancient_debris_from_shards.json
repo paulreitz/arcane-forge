@@ -1,0 +1,31 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_nether_shard": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "arcane-forge:shard_of_nether_wastes",
+              "arcane-forge:shard_of_warped_forest",
+              "arcane-forge:shard_of_crimson_forest",
+              "arcane-forge:shard_of_soul_sand_valley",
+              "arcane-forge:shard_of_basalt_deltas"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_nether_shard"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "arcane-forge:ancient_debris_from_shards"
+    ]
+  }
+}
