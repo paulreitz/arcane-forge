@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BSB",
+    "SCS",
+    "BSB"
+  ],
+  "key": {
+    "B": "minecraft:bone_block",
+    "S": "minecraft:spider_eye",
+    "C": "arcane-forge:arcane_copper_rod"
+  },
+  "result": {
+    "count": 1,
+    "id": "arcane-forge:essence_of_the_slayer"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " A ",
+    "AMA",
+    " A "
+  ],
+  "key": {
+    "A": "arcane-forge:arcane_copper_rod",
+    "M": "minecraft:amethyst_shard"
+  },
+  "result": {
+    "count": 1,
+    "id": "arcane-forge:arcane_binding_agent"
+  }
+}

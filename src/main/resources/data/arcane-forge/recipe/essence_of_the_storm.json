@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "CWC",
+    "WAW",
+    "CLC"
+  ],
+  "key": {
+    "C": "minecraft:copper_block",
+    "W": "minecraft:wind_charge",
+    "L": "minecraft:lightning_rod",
+    "A": "arcane-forge:arcane_copper_rod"
+  },
+  "result": {
+    "count": 1,
+    "id": "arcane-forge:essence_of_the_storm"
+  }
+}

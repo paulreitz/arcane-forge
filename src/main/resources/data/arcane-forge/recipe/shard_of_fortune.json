@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " G ",
+    "GCG",
+    " Q "
+  ],
+  "key": {
+    "G": "minecraft:gold_block",
+    "Q": "minecraft:quartz",
+    "C": "arcane-forge:arcane_copper_rod"
+  },
+  "result": {
+    "count": 1,
+    "id": "arcane-forge:shard_of_fortune"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "arcane-forge:arcane_binding_agent",
+    "arcane-forge:shard_of_the_sea",
+    "arcane-forge:essence_of_ruin",
+    "minecraft:book"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:enchanted_book",
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:impaling": 1
+      }
+    }
+  }
+}

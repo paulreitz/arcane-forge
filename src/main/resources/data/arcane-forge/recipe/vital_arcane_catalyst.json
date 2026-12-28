@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " A ",
+    "ABA",
+    " A "
+  ],
+  "key": {
+    "A": "minecraft:ender_pearl",
+    "B": "arcane-forge:arcane_copper_rod"
+  },
+  "result": {
+    "count": 1,
+    "id": "arcane-forge:vital_arcane_catalyst"
+  }
+}

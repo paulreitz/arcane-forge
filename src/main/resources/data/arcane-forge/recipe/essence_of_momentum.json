@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SFS",
+    "FCF",
+    "SRS"
+  ],
+  "key": {
+    "S": "minecraft:sugar",
+    "F": "minecraft:feather",
+    "R": "minecraft:rabbit_foot",
+    "C": "arcane-forge:arcane_copper_rod"
+  },
+  "result": {
+    "count": 1,
+    "id": "arcane-forge:essence_of_momentum"
+  }
+}

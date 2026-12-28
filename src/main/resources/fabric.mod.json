@@ -1,0 +1,30 @@
+{
+	"schemaVersion": 1,
+	"id": "arcane-forge",
+	"version": "${version}",
+	"name": "Arcane Forge",
+	"description": "Replaces enchanting-table RNG with deterministic crafting: build essences, shards and catalysts to craft any enchanted book at the level you want, and combine the five Nether shards into Ancient Debris.",
+	"authors": [
+		"Paul Reitz"
+	],
+	"license": "All-Rights-Reserved",
+	"icon": "assets/arcane-forge/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"io.paulreitz.arcaneforge.ArcaneForge"
+		],
+		"client": [
+			"io.paulreitz.arcaneforge.client.ArcaneForgeClient"
+		],
+		"fabric-datagen": [
+			"io.paulreitz.arcaneforge.client.ArcaneForgeDataGenerator"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

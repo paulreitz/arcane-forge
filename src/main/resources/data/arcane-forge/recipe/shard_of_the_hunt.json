@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "LML",
+    "FHF",
+    "LML"
+  ],
+  "key": {
+    "L": "minecraft:leather",
+    "M": [
+      "minecraft:beef",
+      "minecraft:porkchop",
+      "minecraft:chicken",
+      "minecraft:mutton",
+      "minecraft:rabbit"
+    ],
+    "F": "minecraft:flint",
+    "H": "arcane-forge:arcane_copper_rod"
+  },
+  "result": {
+    "count": 1,
+    "id": "arcane-forge:shard_of_the_hunt"
+  }
+}

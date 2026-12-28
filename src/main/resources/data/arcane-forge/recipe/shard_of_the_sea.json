@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "DPD",
+    "FBF",
+    "D D"
+  ],
+  "key": {
+    "D": "minecraft:dried_kelp_block",
+    "P": "minecraft:pufferfish",
+    "F": "#minecraft:fishes",
+    "B": "arcane-forge:arcane_copper_rod"
+  },
+  "result": {
+    "count": 1,
+    "id": "arcane-forge:shard_of_the_sea"
+  }
+}

@@ -1,0 +1,111 @@
+Arcane Forge
+io.paulreitz.arcaneforge
+Forge 1.21.11 (yes this Minecraft version exists).
+
+Purpose:
+Replace the pointless RNG grind for endgame gear in Minecraft with a more quest based approach. Inspired by GW2 Legendary system. A clear set of steps that take the grind out into actual game play rather than the standard enchanting table/lectern roulette.
+
+Additionally, introduce nether shards, one for each nether biome. Combining all nether shards produces one ancient debris. Still difficult but avoids RNG grinding.
+
+Base Component:
+the base component starts with arcane copper rods which are made with six copper ingots and one redstone dust:
+
+Arcane Copper Rod:
+Copper Ingot			Copper Ingot
+Copper Ingot	Redstone Dust	Copper Ingot
+Copper Ingot			Copper Ingot
+
+Arcane Binding Agent:
+Arcane Copper Rod	Arcane Copper Rod	Arcane Copper Rod
+Arcane Copper Rod	Arcane Copper Rod	Arcane Copper Rod
+Arcane Copper Rod	Arcane Copper Rod	Arcane Copper Rod
+
+
+Nether Shards:
+Each nether shard takes one Arcane Copper Rod surrounded by 8 items specific to that biome:
+Shard of Nether Waste		Nether Bricks
+Shard of Warped Forest		Warped Wart
+Shard of Crimson Forest		Crimson Hyphae
+Shard of Soul Sand Valley	Soul Sand
+Shard of Basalt Delta		Magma Cream
+
+Combining one of each Shard with Arcane Binding Agent creates a single ancient debris.
+
+General Essences:
+There are several core essences that will be craftable from items from that region
+    • Shard of the Sea
+    • Shard of the Hunt
+    • Shard of the Guardian
+    • Shard of Fortune
+    • Shard of the Inferno
+    • Shard of the void
+
+#Arcane Catalyst
+level II    Green   Vital Arcane Catalyst       Ender Pearls
+Level III   Blue    Resonant Arcane Catalyst    Breeze Rods
+Level IV    Red     Potent Arcane Catalyst      Magma Cream
+Level V     Purple  Eternal Arcane Catalyst     Echo Shard
+
+#Enchantment Recipes:
+The base recipe for any enchantment is this shapeless recipe"
+ - Book
+ - Arcane Binding Agent (arcane-forge:arcane_binding_agent)
+ - One Shard
+ - One Essence
+ (The shard/essence combination is per enchantment)
+
+the base recipe creates the level 1 recipe. To create higher level enchantments, add a catalyst to the recipe according to the list under #Arcane Catalyst
+Aqua Affinity and Looting levels 1 through 3 are already done and can be used as references.
+Below is a list of every enchantment (minus the ones already done) with their shard, and highest level. We need to add the recipe for every enchantment and every level
+
+Sharpness       Shard of the Guardian       Essence of Clarity   V
+Fortune         Shard of Fortune            Essence of Clarity  III
+Power           Shard of the Void           Essence of Clarity  V
+Impaling        Shard of the Sea            Essence of Ruin     V
+Sweeping Edge   Shard of the Hunt           Essence of Ruin     III
+Thorns          Shard of the Guardian       Essence of Ruin     III
+Quick Charge    Shard of Fortune            Essence of Ruin     III
+Fire Aspect     Shard of the Inferno        Essence of Ruin     IV
+Curse of Vanishing  Shard of the Void       Essence of Ruin     I
+Respiration     Shard of the Sea            Essence of Defense  III
+Knockback       Shard of the Hunt           Essence of Defense  II
+Protection      Shard of the Guardian       Essence of Defence  IV
+Mending         Shard of Fortune            Essence of Defense  I
+Depth Strider   Shard of the Sea            Essence of Endurance    III
+Multishot       Shard of the Hunt           Essence of Endurance    I
+Breach          Shard of the Guardian       Essence of Endurance    IV
+Unbreaking      Shard of Fortune            Esseance of Endurance   III
+Infinity        Shard of the Hunt           Essence of Preservation I
+Density         Shard of the Guardian       Essence of Preservation V
+Silk Touch      Shard of Fortune            Essence of Preservation I
+Curse of Binding    Shard of the Void       Essence of Preservation I
+Lure            Shard of the Sea            Essence of the Slayer   III
+Cleaving        Shard of the Hunt           Essence of the Slayer   III
+Blast Protection    Shard of the Guardian   Essence of the Slayer   IV
+Loyalty         Shard of Fortune            Essence of the Slayer   III
+Flame           Shard of the Inferno        Essence of the Slayer   I
+Channeling      Shard of the Void           Essence of the Slayer   I
+Frost Walker    Shard of the Sea            Essence of Momentum    II
+Piercing        Shard of the Hunt           Essence of Momentum    IV
+Swift Sneak     Shard of the Guardian       Essence of Momentum    III
+Efficiency      Shard of Fortune            Essence of Momentum    V
+Lunge           Shard of the Inferno        Essence of Momentum    III
+Soul Speed      Shard of the Void           Essence of Momentum    III
+Riptide         Shard of the sea            Essence of the Storm    III
+Punch           Shard of the Hunt           Essence of the Storm    II
+Fire Protection Shard of the Guardian       Essence of the Storm    IV
+Wind Burst      Shard of the Void           Essence of the Storm    III
+Luck of the Sea Shard of the Sea            Essence of the Abyss    III
+Bane of Arthropods  Shard of the Hunt       Essence of the Abyss    V
+Feather Falling     Shard of the Guardian   Essence of the Abyss    IV
+Smite           Shard of the Void           Essence of the Abyss    V
+------------------------------------------------------------------------
+
+codes: https://minecraft.wiki/w/Java_Edition_data_values/Items
+more codes: https://minecraftitemids.com/
+textures: https://mcasset.cloud/1.21.11/
+
+Good test seeds (according to Grok)
+-6717666844935858147
+1920597801723635057
+6942819957569141

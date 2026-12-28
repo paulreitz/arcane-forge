@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "arcane-forge:shard_of_nether_wastes",
+    "arcane-forge:shard_of_warped_forest",
+    "arcane-forge:shard_of_crimson_forest",
+    "arcane-forge:shard_of_soul_sand_valley",
+    "arcane-forge:shard_of_basalt_deltas",
+    "arcane-forge:arcane_binding_agent"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:ancient_debris"
+  }
+}

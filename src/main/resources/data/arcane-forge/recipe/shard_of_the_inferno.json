@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BCB",
+    "CRC",
+    "BCB"
+  ],
+  "key": {
+    "B": "minecraft:blaze_powder",
+    "C": [
+      "minecraft:coal",
+      "minecraft:charcoal"
+    ],
+    "R": "arcane-forge:arcane_copper_rod"
+  },
+  "result": {
+    "count": 1,
+    "id": "arcane-forge:shard_of_the_inferno"
+  }
+}

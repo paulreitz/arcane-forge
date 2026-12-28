@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "GAG",
+    "GCG",
+    "GSG"
+  ],
+  "key": {
+    "G": "minecraft:glow_ink_sac",
+    "A": "minecraft:amethyst_shard",
+    "S": "minecraft:sculk",
+    "C": "arcane-forge:arcane_copper_rod"
+  },
+  "result": {
+    "count": 1,
+    "id": "arcane-forge:essence_of_the_abyss"
+  }
+}

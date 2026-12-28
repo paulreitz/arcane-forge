@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "arcane-forge:arcane_binding_agent",
+    "arcane-forge:shard_of_the_void",
+    "arcane-forge:essence_of_clarity",
+    "arcane-forge:eternal_arcane_catalyst",
+    "minecraft:book"
+  ],
+  "result": {
+    "count": 1,
+    "id": "minecraft:enchanted_book",
+    "components": {
+      "minecraft:stored_enchantments": {
+        "minecraft:power": 5
+      }
+    }
+  }
+}

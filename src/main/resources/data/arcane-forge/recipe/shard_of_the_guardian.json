@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BSB",
+    "ICI",
+    "BSB"
+  ],
+  "key": {
+    "B": "minecraft:bone_block",
+    "S": "minecraft:shield",
+    "I": "minecraft:iron_block",
+    "C": "arcane-forge:arcane_copper_rod"
+  },
+  "result": {
+    "count": 1,
+    "id": "arcane-forge:shard_of_the_guardian"
+  }
+}

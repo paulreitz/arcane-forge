@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SSS",
+    "LGL",
+    " A "
+  ],
+  "key": {
+    "S": "minecraft:glow_ink_sac",
+    "L": "#arcane-forge:light_blocks",
+    "G": "arcane-forge:arcane_copper_rod",
+    "A": "minecraft:amethyst_shard"
+  },
+  "result": {
+    "count": 1,
+    "id": "arcane-forge:essence_of_clarity"
+  }
+}
