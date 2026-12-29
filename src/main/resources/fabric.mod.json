@@ -3,7 +3,7 @@
 	"id": "arcane-forge",
 	"version": "${version}",
 	"name": "Arcane Forge",
-	"description": "Replaces enchanting-table RNG with deterministic crafting: build essences, shards and catalysts to craft any enchanted book at the level you want, and combine the five Nether shards into Ancient Debris.",
+	"description": "Adds an enchantment crafting system as an alternative to RNG based enchanting. Craft components from materials gathered across the world and the Nether to create any enchanted book at the level you want.",
 	"authors": [
 		"Paul Reitz"
 	],
