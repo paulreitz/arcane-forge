@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-**ArcaneForge** is a Fabric mod for Minecraft 1.21.11 that replaces the RNG-heavy enchanting grind with a deterministic, quest-inspired crafting system (inspired by Guild Wars 2's Legendary gear). It also adds Nether Shards as a crafting path to Ancient Debris. Design notes: `design/`.
+**ArcaneForge** is a Fabric mod for Minecraft 1.21.11 that adds an enchantment crafting system as an alternative to RNG based enchanting. Craft components from materials gathered across the world and the Nether to create any enchanted book at the level you want. Inspired by the legendary gear in Guild Wars 2. It also adds Nether Shards as a crafting path to Ancient Debris. Design notes: `design/`.
 
 - **Mod ID**: `arcane-forge`
 - **Package root**: `io.paulreitz.arcaneforge`
