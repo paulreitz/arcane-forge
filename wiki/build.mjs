@@ -166,7 +166,7 @@ function site(depth) {
     const deep = direct(r).some(({ item }) => isMod(item.key));
     return `<section class="recipe"${id ? ` id="${id}"` : ''}>${heading ? `<h3>${heading}</h3>` : ''}${craft(r, label)}<div>${need(direct(r))}
 <p class="mute">${r.shaped ? 'Place it exactly like this.' : 'Any order works.'}</p>
-${deep ? `<details><summary>Everything it takes, from scratch</summary>${need(raw(r))}</details>` : ''}</div></section>`;
+${deep ? `<details><summary>Full list of base ingredients</summary>${need(raw(r))}</details>` : ''}</div></section>`;
   };
   return { up, img, slot, need, recipe };
 }
