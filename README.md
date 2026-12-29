@@ -2,7 +2,7 @@
 
 # Arcane Forge
 
-A Fabric mod for Minecraft that adds an enchantment crafting system as an alternative to RNG based enchanting.
+A Fabric mod for Minecraft that adds an enchantment crafting system as an alternative to RNG based enchanting. Craft components from materials gathered across the world and the Nether to create any enchanted book at the level you want.
 
 > **This is a preview release.** The mod is still in active development, so some recipes may change.
 
