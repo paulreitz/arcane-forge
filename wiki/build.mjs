@@ -263,7 +263,7 @@ for (const id of listed) if (!items.has(id)) fail(`${id} has no recipe`);
   const fig = (id, label, cls = '') => `<li${cls}><figure>${slot(one(id))}<figcaption>${label}</figcaption></figure></li>`;
   page('index.html', 'Arcane Forge', `<div class="hero"><img src="icons/mod/icon.png" alt=""><div>
 <h1>Arcane Forge</h1>
-<p class="lead">A Fabric mod for Minecraft that adds an enchantment crafting system as an alternative to RNG based enchanting.</p>
+<p class="lead">A Fabric mod for Minecraft that adds an enchantment crafting system as an alternative to RNG based enchanting. Craft components from materials gathered across the world and the Nether to create any enchanted book at the level you want.</p>
 <a class="btn" href="install.html">Get the mod</a><a class="btn" href="enchantments/index.html">Find an enchantment</a>
 </div></div>
 <p class="notice">This is a preview release. The mod is still in active development, so some recipes may change.</p>
