@@ -97,6 +97,14 @@ private static Item register(String id, Item.Properties properties) {
 - **Essence of Clarity** — uses the `#arcane-forge:light_blocks` tag for its light-block slots.
 - **Enchanted books** — shapeless: book + binding agent + shard + essence (per `design/Arcane Forge.txt`); levels II–V add Vital / Resonant / Potent / Eternal Arcane Catalyst. Every vanilla enchantment and level is covered (Cleaving from the design table was dropped — not a vanilla enchantment) (plus Projectile Protection, which isn't in the design table).
 
+## Wiki
+
+The public wiki is plain HTML in `docs/` (served by GitHub Pages), on the newest branch only. **Never edit `docs/` by hand**: it's generated from the recipe files.
+
+- After changing a recipe, item name or item texture, run `node wiki/build.mjs` and commit `docs/` with it.
+- `wiki/pages/*.md` are the written pages, `wiki/enchantments.json` has each enchantment's gear and one-line description, and `wiki/icons/` has the icons for vanilla items (CC BY-SA 4.0, see `CREDITS.md` there). No Mojang textures.
+- The script stops with an error if an ingredient has no icon, or an item isn't in a section of the Items page.
+
 ## Recipe history
 
 - **2026-12-12 — Ancient Debris** changed from shards + **Arcane Copper Rod** to shards + **Arcane Binding Agent** to match the design notes. To revert, swap `arcane-forge:arcane_binding_agent` back to `arcane-forge:arcane_copper_rod` in `recipe/ancient_debris_from_shards.json`.

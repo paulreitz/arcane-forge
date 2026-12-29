@@ -1,0 +1,2545 @@
+{
+ "items": {
+  "minecraft:ancient_debris": {
+   "shaped": false,
+   "grid": [
+    "arcane-forge:shard_of_nether_wastes",
+    "arcane-forge:shard_of_warped_forest",
+    "arcane-forge:shard_of_crimson_forest",
+    "arcane-forge:shard_of_soul_sand_valley",
+    "arcane-forge:shard_of_basalt_deltas",
+    "arcane-forge:arcane_binding_agent",
+    null,
+    null,
+    null
+   ],
+   "count": 1
+  },
+  "arcane-forge:arcane_binding_agent": {
+   "shaped": true,
+   "grid": [
+    null,
+    "arcane-forge:arcane_copper_rod",
+    null,
+    "arcane-forge:arcane_copper_rod",
+    "minecraft:amethyst_shard",
+    "arcane-forge:arcane_copper_rod",
+    null,
+    "arcane-forge:arcane_copper_rod",
+    null
+   ],
+   "count": 1
+  },
+  "arcane-forge:arcane_copper_rod": {
+   "shaped": true,
+   "grid": [
+    "minecraft:copper_ingot",
+    null,
+    "minecraft:copper_ingot",
+    "minecraft:copper_ingot",
+    "minecraft:redstone",
+    "minecraft:copper_ingot",
+    "minecraft:copper_ingot",
+    null,
+    "minecraft:copper_ingot"
+   ],
+   "count": 1
+  },
+  "arcane-forge:essence_of_clarity": {
+   "shaped": true,
+   "grid": [
+    "minecraft:glow_ink_sac",
+    "minecraft:glow_ink_sac",
+    "minecraft:glow_ink_sac",
+    "#arcane-forge:light_blocks",
+    "arcane-forge:arcane_copper_rod",
+    "#arcane-forge:light_blocks",
+    null,
+    "minecraft:amethyst_shard",
+    null
+   ],
+   "count": 1
+  },
+  "arcane-forge:essence_of_defense": {
+   "shaped": true,
+   "grid": [
+    "minecraft:iron_ingot",
+    "minecraft:shield",
+    "minecraft:iron_ingot",
+    "#minecraft:logs",
+    "arcane-forge:arcane_copper_rod",
+    "#minecraft:logs",
+    "minecraft:iron_ingot",
+    null,
+    "minecraft:iron_ingot"
+   ],
+   "count": 1
+  },
+  "arcane-forge:essence_of_endurance": {
+   "shaped": true,
+   "grid": [
+    "minecraft:leather",
+    "minecraft:blaze_rod",
+    "minecraft:leather",
+    "minecraft:blaze_rod",
+    "arcane-forge:arcane_copper_rod",
+    "minecraft:blaze_rod",
+    "minecraft:leather",
+    "minecraft:blaze_rod",
+    "minecraft:leather"
+   ],
+   "count": 1
+  },
+  "arcane-forge:essence_of_momentum": {
+   "shaped": true,
+   "grid": [
+    "minecraft:sugar",
+    "minecraft:feather",
+    "minecraft:sugar",
+    "minecraft:feather",
+    "arcane-forge:arcane_copper_rod",
+    "minecraft:feather",
+    "minecraft:sugar",
+    "minecraft:rabbit_foot",
+    "minecraft:sugar"
+   ],
+   "count": 1
+  },
+  "arcane-forge:essence_of_preservation": {
+   "shaped": true,
+   "grid": [
+    "minecraft:glass",
+    "minecraft:honey_bottle",
+    "minecraft:glass",
+    "minecraft:honey_bottle",
+    "arcane-forge:arcane_copper_rod",
+    "minecraft:honey_bottle",
+    "minecraft:glass",
+    "minecraft:obsidian",
+    "minecraft:glass"
+   ],
+   "count": 1
+  },
+  "arcane-forge:essence_of_ruin": {
+   "shaped": true,
+   "grid": [
+    "minecraft:rotten_flesh",
+    "minecraft:gunpowder",
+    "minecraft:rotten_flesh",
+    "minecraft:gunpowder",
+    "arcane-forge:arcane_copper_rod",
+    "minecraft:gunpowder",
+    "minecraft:rotten_flesh",
+    "minecraft:gunpowder",
+    "minecraft:rotten_flesh"
+   ],
+   "count": 1
+  },
+  "arcane-forge:essence_of_the_abyss": {
+   "shaped": true,
+   "grid": [
+    "minecraft:glow_ink_sac",
+    "minecraft:amethyst_shard",
+    "minecraft:glow_ink_sac",
+    "minecraft:glow_ink_sac",
+    "arcane-forge:arcane_copper_rod",
+    "minecraft:glow_ink_sac",
+    "minecraft:glow_ink_sac",
+    "minecraft:sculk",
+    "minecraft:glow_ink_sac"
+   ],
+   "count": 1
+  },
+  "arcane-forge:essence_of_the_slayer": {
+   "shaped": true,
+   "grid": [
+    "minecraft:bone_block",
+    "minecraft:spider_eye",
+    "minecraft:bone_block",
+    "minecraft:spider_eye",
+    "arcane-forge:arcane_copper_rod",
+    "minecraft:spider_eye",
+    "minecraft:bone_block",
+    "minecraft:spider_eye",
+    "minecraft:bone_block"
+   ],
+   "count": 1
+  },
+  "arcane-forge:essence_of_the_storm": {
+   "shaped": true,
+   "grid": [
+    "minecraft:copper_block",
+    "minecraft:wind_charge",
+    "minecraft:copper_block",
+    "minecraft:wind_charge",
+    "arcane-forge:arcane_copper_rod",
+    "minecraft:wind_charge",
+    "minecraft:copper_block",
+    "minecraft:lightning_rod",
+    "minecraft:copper_block"
+   ],
+   "count": 1
+  },
+  "arcane-forge:eternal_arcane_catalyst": {
+   "shaped": true,
+   "grid": [
+    null,
+    "minecraft:echo_shard",
+    null,
+    "minecraft:echo_shard",
+    "arcane-forge:arcane_copper_rod",
+    "minecraft:echo_shard",
+    null,
+    "minecraft:echo_shard",
+    null
+   ],
+   "count": 1
+  },
+  "arcane-forge:potent_arcane_catalyst": {
+   "shaped": true,
+   "grid": [
+    null,
+    "minecraft:magma_cream",
+    null,
+    "minecraft:magma_cream",
+    "arcane-forge:arcane_copper_rod",
+    "minecraft:magma_cream",
+    null,
+    "minecraft:magma_cream",
+    null
+   ],
+   "count": 1
+  },
+  "arcane-forge:resonant_arcane_catalyst": {
+   "shaped": true,
+   "grid": [
+    null,
+    "minecraft:breeze_rod",
+    null,
+    "minecraft:breeze_rod",
+    "arcane-forge:arcane_copper_rod",
+    "minecraft:breeze_rod",
+    null,
+    "minecraft:breeze_rod",
+    null
+   ],
+   "count": 1
+  },
+  "arcane-forge:shard_of_basalt_deltas": {
+   "shaped": true,
+   "grid": [
+    "minecraft:magma_cream",
+    "minecraft:magma_cream",
+    "minecraft:magma_cream",
+    "minecraft:magma_cream",
+    "arcane-forge:arcane_copper_rod",
+    "minecraft:magma_cream",
+    "minecraft:magma_cream",
+    "minecraft:magma_cream",
+    "minecraft:magma_cream"
+   ],
+   "count": 1
+  },
+  "arcane-forge:shard_of_crimson_forest": {
+   "shaped": true,
+   "grid": [
+    "minecraft:nether_wart_block",
+    "minecraft:nether_wart_block",
+    "minecraft:nether_wart_block",
+    "minecraft:nether_wart_block",
+    "arcane-forge:arcane_copper_rod",
+    "minecraft:nether_wart_block",
+    "minecraft:nether_wart_block",
+    "minecraft:nether_wart_block",
+    "minecraft:nether_wart_block"
+   ],
+   "count": 1
+  },
+  "arcane-forge:shard_of_fortune": {
+   "shaped": true,
+   "grid": [
+    null,
+    "minecraft:gold_block",
+    null,
+    "minecraft:gold_block",
+    "arcane-forge:arcane_copper_rod",
+    "minecraft:gold_block",
+    null,
+    "minecraft:quartz",
+    null
+   ],
+   "count": 1
+  },
+  "arcane-forge:shard_of_nether_wastes": {
+   "shaped": true,
+   "grid": [
+    "minecraft:nether_bricks",
+    "minecraft:nether_bricks",
+    "minecraft:nether_bricks",
+    "minecraft:nether_bricks",
+    "arcane-forge:arcane_copper_rod",
+    "minecraft:nether_bricks",
+    "minecraft:nether_bricks",
+    "minecraft:nether_bricks",
+    "minecraft:nether_bricks"
+   ],
+   "count": 1
+  },
+  "arcane-forge:shard_of_soul_sand_valley": {
+   "shaped": true,
+   "grid": [
+    "minecraft:soul_sand",
+    "minecraft:soul_sand",
+    "minecraft:soul_sand",
+    "minecraft:soul_sand",
+    "arcane-forge:arcane_copper_rod",
+    "minecraft:soul_sand",
+    "minecraft:soul_sand",
+    "minecraft:soul_sand",
+    "minecraft:soul_sand"
+   ],
+   "count": 1
+  },
+  "arcane-forge:shard_of_the_guardian": {
+   "shaped": true,
+   "grid": [
+    "minecraft:bone_block",
+    "minecraft:shield",
+    "minecraft:bone_block",
+    "minecraft:iron_block",
+    "arcane-forge:arcane_copper_rod",
+    "minecraft:iron_block",
+    "minecraft:bone_block",
+    "minecraft:shield",
+    "minecraft:bone_block"
+   ],
+   "count": 1
+  },
+  "arcane-forge:shard_of_the_hunt": {
+   "shaped": true,
+   "grid": [
+    "minecraft:leather",
+    "minecraft:beef|minecraft:porkchop|minecraft:chicken|minecraft:mutton|minecraft:rabbit",
+    "minecraft:leather",
+    "minecraft:flint",
+    "arcane-forge:arcane_copper_rod",
+    "minecraft:flint",
+    "minecraft:leather",
+    "minecraft:beef|minecraft:porkchop|minecraft:chicken|minecraft:mutton|minecraft:rabbit",
+    "minecraft:leather"
+   ],
+   "count": 1
+  },
+  "arcane-forge:shard_of_the_inferno": {
+   "shaped": true,
+   "grid": [
+    "minecraft:blaze_powder",
+    "minecraft:coal|minecraft:charcoal",
+    "minecraft:blaze_powder",
+    "minecraft:coal|minecraft:charcoal",
+    "arcane-forge:arcane_copper_rod",
+    "minecraft:coal|minecraft:charcoal",
+    "minecraft:blaze_powder",
+    "minecraft:coal|minecraft:charcoal",
+    "minecraft:blaze_powder"
+   ],
+   "count": 1
+  },
+  "arcane-forge:shard_of_the_sea": {
+   "shaped": true,
+   "grid": [
+    "minecraft:dried_kelp_block",
+    "minecraft:pufferfish",
+    "minecraft:dried_kelp_block",
+    "#minecraft:fishes",
+    "arcane-forge:arcane_copper_rod",
+    "#minecraft:fishes",
+    "minecraft:dried_kelp_block",
+    null,
+    "minecraft:dried_kelp_block"
+   ],
+   "count": 1
+  },
+  "arcane-forge:shard_of_the_void": {
+   "shaped": true,
+   "grid": [
+    null,
+    "minecraft:obsidian",
+    null,
+    "minecraft:ender_pearl",
+    "arcane-forge:arcane_copper_rod",
+    "minecraft:ender_pearl",
+    null,
+    "minecraft:obsidian",
+    null
+   ],
+   "count": 1
+  },
+  "arcane-forge:shard_of_warped_forest": {
+   "shaped": true,
+   "grid": [
+    "minecraft:warped_wart_block",
+    "minecraft:warped_wart_block",
+    "minecraft:warped_wart_block",
+    "minecraft:warped_wart_block",
+    "arcane-forge:arcane_copper_rod",
+    "minecraft:warped_wart_block",
+    "minecraft:warped_wart_block",
+    "minecraft:warped_wart_block",
+    "minecraft:warped_wart_block"
+   ],
+   "count": 1
+  },
+  "arcane-forge:vital_arcane_catalyst": {
+   "shaped": true,
+   "grid": [
+    null,
+    "minecraft:ender_pearl",
+    null,
+    "minecraft:ender_pearl",
+    "arcane-forge:arcane_copper_rod",
+    "minecraft:ender_pearl",
+    null,
+    "minecraft:ender_pearl",
+    null
+   ],
+   "count": 1
+  }
+ },
+ "enchantments": {
+  "aqua_affinity": [
+   {
+    "level": 1,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_sea",
+     "arcane-forge:essence_of_clarity",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   }
+  ],
+  "bane_of_arthropods": [
+   {
+    "level": 1,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_hunt",
+     "arcane-forge:essence_of_the_abyss",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 2,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_hunt",
+     "arcane-forge:essence_of_the_abyss",
+     "arcane-forge:vital_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 3,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_hunt",
+     "arcane-forge:essence_of_the_abyss",
+     "arcane-forge:resonant_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 4,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_hunt",
+     "arcane-forge:essence_of_the_abyss",
+     "arcane-forge:potent_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 5,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_hunt",
+     "arcane-forge:essence_of_the_abyss",
+     "arcane-forge:eternal_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   }
+  ],
+  "blast_protection": [
+   {
+    "level": 1,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_guardian",
+     "arcane-forge:essence_of_the_slayer",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 2,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_guardian",
+     "arcane-forge:essence_of_the_slayer",
+     "arcane-forge:vital_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 3,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_guardian",
+     "arcane-forge:essence_of_the_slayer",
+     "arcane-forge:resonant_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 4,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_guardian",
+     "arcane-forge:essence_of_the_slayer",
+     "arcane-forge:potent_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   }
+  ],
+  "breach": [
+   {
+    "level": 1,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_guardian",
+     "arcane-forge:essence_of_endurance",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 2,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_guardian",
+     "arcane-forge:essence_of_endurance",
+     "arcane-forge:vital_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 3,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_guardian",
+     "arcane-forge:essence_of_endurance",
+     "arcane-forge:resonant_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 4,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_guardian",
+     "arcane-forge:essence_of_endurance",
+     "arcane-forge:potent_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   }
+  ],
+  "channeling": [
+   {
+    "level": 1,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_void",
+     "arcane-forge:essence_of_the_slayer",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   }
+  ],
+  "binding_curse": [
+   {
+    "level": 1,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_void",
+     "arcane-forge:essence_of_preservation",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   }
+  ],
+  "vanishing_curse": [
+   {
+    "level": 1,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_void",
+     "arcane-forge:essence_of_ruin",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   }
+  ],
+  "density": [
+   {
+    "level": 1,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_guardian",
+     "arcane-forge:essence_of_preservation",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 2,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_guardian",
+     "arcane-forge:essence_of_preservation",
+     "arcane-forge:vital_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 3,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_guardian",
+     "arcane-forge:essence_of_preservation",
+     "arcane-forge:resonant_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 4,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_guardian",
+     "arcane-forge:essence_of_preservation",
+     "arcane-forge:potent_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 5,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_guardian",
+     "arcane-forge:essence_of_preservation",
+     "arcane-forge:eternal_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   }
+  ],
+  "depth_strider": [
+   {
+    "level": 1,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_sea",
+     "arcane-forge:essence_of_endurance",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 2,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_sea",
+     "arcane-forge:essence_of_endurance",
+     "arcane-forge:vital_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 3,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_sea",
+     "arcane-forge:essence_of_endurance",
+     "arcane-forge:resonant_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   }
+  ],
+  "efficiency": [
+   {
+    "level": 1,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_fortune",
+     "arcane-forge:essence_of_momentum",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 2,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_fortune",
+     "arcane-forge:essence_of_momentum",
+     "arcane-forge:vital_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 3,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_fortune",
+     "arcane-forge:essence_of_momentum",
+     "arcane-forge:resonant_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 4,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_fortune",
+     "arcane-forge:essence_of_momentum",
+     "arcane-forge:potent_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 5,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_fortune",
+     "arcane-forge:essence_of_momentum",
+     "arcane-forge:eternal_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   }
+  ],
+  "feather_falling": [
+   {
+    "level": 1,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_guardian",
+     "arcane-forge:essence_of_the_abyss",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 2,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_guardian",
+     "arcane-forge:essence_of_the_abyss",
+     "arcane-forge:vital_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 3,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_guardian",
+     "arcane-forge:essence_of_the_abyss",
+     "arcane-forge:resonant_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 4,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_guardian",
+     "arcane-forge:essence_of_the_abyss",
+     "arcane-forge:potent_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   }
+  ],
+  "fire_aspect": [
+   {
+    "level": 1,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_inferno",
+     "arcane-forge:essence_of_ruin",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 2,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_inferno",
+     "arcane-forge:essence_of_ruin",
+     "arcane-forge:vital_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   }
+  ],
+  "fire_protection": [
+   {
+    "level": 1,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_guardian",
+     "arcane-forge:essence_of_the_storm",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 2,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_guardian",
+     "arcane-forge:essence_of_the_storm",
+     "arcane-forge:vital_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 3,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_guardian",
+     "arcane-forge:essence_of_the_storm",
+     "arcane-forge:resonant_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 4,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_guardian",
+     "arcane-forge:essence_of_the_storm",
+     "arcane-forge:potent_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   }
+  ],
+  "flame": [
+   {
+    "level": 1,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_inferno",
+     "arcane-forge:essence_of_the_slayer",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   }
+  ],
+  "fortune": [
+   {
+    "level": 1,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_fortune",
+     "arcane-forge:essence_of_clarity",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 2,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_fortune",
+     "arcane-forge:essence_of_clarity",
+     "arcane-forge:vital_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 3,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_fortune",
+     "arcane-forge:essence_of_clarity",
+     "arcane-forge:resonant_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   }
+  ],
+  "frost_walker": [
+   {
+    "level": 1,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_sea",
+     "arcane-forge:essence_of_momentum",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 2,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_sea",
+     "arcane-forge:essence_of_momentum",
+     "arcane-forge:vital_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   }
+  ],
+  "impaling": [
+   {
+    "level": 1,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_sea",
+     "arcane-forge:essence_of_ruin",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 2,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_sea",
+     "arcane-forge:essence_of_ruin",
+     "arcane-forge:vital_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 3,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_sea",
+     "arcane-forge:essence_of_ruin",
+     "arcane-forge:resonant_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 4,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_sea",
+     "arcane-forge:essence_of_ruin",
+     "arcane-forge:potent_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 5,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_sea",
+     "arcane-forge:essence_of_ruin",
+     "arcane-forge:eternal_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   }
+  ],
+  "infinity": [
+   {
+    "level": 1,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_hunt",
+     "arcane-forge:essence_of_preservation",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   }
+  ],
+  "knockback": [
+   {
+    "level": 1,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_hunt",
+     "arcane-forge:essence_of_defense",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 2,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_hunt",
+     "arcane-forge:essence_of_defense",
+     "arcane-forge:vital_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   }
+  ],
+  "looting": [
+   {
+    "level": 1,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_hunt",
+     "arcane-forge:essence_of_clarity",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 2,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_hunt",
+     "arcane-forge:essence_of_clarity",
+     "arcane-forge:vital_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 3,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_hunt",
+     "arcane-forge:essence_of_clarity",
+     "arcane-forge:resonant_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   }
+  ],
+  "loyalty": [
+   {
+    "level": 1,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_fortune",
+     "arcane-forge:essence_of_the_slayer",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 2,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_fortune",
+     "arcane-forge:essence_of_the_slayer",
+     "arcane-forge:vital_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 3,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_fortune",
+     "arcane-forge:essence_of_the_slayer",
+     "arcane-forge:resonant_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   }
+  ],
+  "luck_of_the_sea": [
+   {
+    "level": 1,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_sea",
+     "arcane-forge:essence_of_the_abyss",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 2,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_sea",
+     "arcane-forge:essence_of_the_abyss",
+     "arcane-forge:vital_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 3,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_sea",
+     "arcane-forge:essence_of_the_abyss",
+     "arcane-forge:resonant_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   }
+  ],
+  "lunge": [
+   {
+    "level": 1,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_inferno",
+     "arcane-forge:essence_of_momentum",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 2,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_inferno",
+     "arcane-forge:essence_of_momentum",
+     "arcane-forge:vital_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 3,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_inferno",
+     "arcane-forge:essence_of_momentum",
+     "arcane-forge:resonant_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   }
+  ],
+  "lure": [
+   {
+    "level": 1,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_sea",
+     "arcane-forge:essence_of_the_slayer",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 2,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_sea",
+     "arcane-forge:essence_of_the_slayer",
+     "arcane-forge:vital_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 3,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_sea",
+     "arcane-forge:essence_of_the_slayer",
+     "arcane-forge:resonant_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   }
+  ],
+  "mending": [
+   {
+    "level": 1,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_fortune",
+     "arcane-forge:essence_of_defense",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   }
+  ],
+  "multishot": [
+   {
+    "level": 1,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_hunt",
+     "arcane-forge:essence_of_endurance",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   }
+  ],
+  "piercing": [
+   {
+    "level": 1,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_hunt",
+     "arcane-forge:essence_of_momentum",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 2,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_hunt",
+     "arcane-forge:essence_of_momentum",
+     "arcane-forge:vital_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 3,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_hunt",
+     "arcane-forge:essence_of_momentum",
+     "arcane-forge:resonant_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 4,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_hunt",
+     "arcane-forge:essence_of_momentum",
+     "arcane-forge:potent_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   }
+  ],
+  "power": [
+   {
+    "level": 1,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_void",
+     "arcane-forge:essence_of_clarity",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 2,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_void",
+     "arcane-forge:essence_of_clarity",
+     "arcane-forge:vital_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 3,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_void",
+     "arcane-forge:essence_of_clarity",
+     "arcane-forge:resonant_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 4,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_void",
+     "arcane-forge:essence_of_clarity",
+     "arcane-forge:potent_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 5,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_void",
+     "arcane-forge:essence_of_clarity",
+     "arcane-forge:eternal_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   }
+  ],
+  "projectile_protection": [
+   {
+    "level": 1,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_void",
+     "arcane-forge:essence_of_defense",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 2,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_void",
+     "arcane-forge:essence_of_defense",
+     "arcane-forge:vital_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 3,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_void",
+     "arcane-forge:essence_of_defense",
+     "arcane-forge:resonant_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 4,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_void",
+     "arcane-forge:essence_of_defense",
+     "arcane-forge:potent_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   }
+  ],
+  "protection": [
+   {
+    "level": 1,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_guardian",
+     "arcane-forge:essence_of_defense",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 2,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_guardian",
+     "arcane-forge:essence_of_defense",
+     "arcane-forge:vital_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 3,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_guardian",
+     "arcane-forge:essence_of_defense",
+     "arcane-forge:resonant_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 4,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_guardian",
+     "arcane-forge:essence_of_defense",
+     "arcane-forge:potent_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   }
+  ],
+  "punch": [
+   {
+    "level": 1,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_hunt",
+     "arcane-forge:essence_of_the_storm",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 2,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_hunt",
+     "arcane-forge:essence_of_the_storm",
+     "arcane-forge:vital_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   }
+  ],
+  "quick_charge": [
+   {
+    "level": 1,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_fortune",
+     "arcane-forge:essence_of_ruin",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 2,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_fortune",
+     "arcane-forge:essence_of_ruin",
+     "arcane-forge:vital_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 3,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_fortune",
+     "arcane-forge:essence_of_ruin",
+     "arcane-forge:resonant_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   }
+  ],
+  "respiration": [
+   {
+    "level": 1,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_sea",
+     "arcane-forge:essence_of_defense",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 2,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_sea",
+     "arcane-forge:essence_of_defense",
+     "arcane-forge:vital_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 3,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_sea",
+     "arcane-forge:essence_of_defense",
+     "arcane-forge:resonant_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   }
+  ],
+  "riptide": [
+   {
+    "level": 1,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_sea",
+     "arcane-forge:essence_of_the_storm",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 2,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_sea",
+     "arcane-forge:essence_of_the_storm",
+     "arcane-forge:vital_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 3,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_sea",
+     "arcane-forge:essence_of_the_storm",
+     "arcane-forge:resonant_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   }
+  ],
+  "sharpness": [
+   {
+    "level": 1,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_guardian",
+     "arcane-forge:essence_of_clarity",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 2,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_guardian",
+     "arcane-forge:essence_of_clarity",
+     "arcane-forge:vital_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 3,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_guardian",
+     "arcane-forge:essence_of_clarity",
+     "arcane-forge:resonant_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 4,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_guardian",
+     "arcane-forge:essence_of_clarity",
+     "arcane-forge:potent_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 5,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_guardian",
+     "arcane-forge:essence_of_clarity",
+     "arcane-forge:eternal_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   }
+  ],
+  "silk_touch": [
+   {
+    "level": 1,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_fortune",
+     "arcane-forge:essence_of_preservation",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   }
+  ],
+  "smite": [
+   {
+    "level": 1,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_void",
+     "arcane-forge:essence_of_the_abyss",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 2,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_void",
+     "arcane-forge:essence_of_the_abyss",
+     "arcane-forge:vital_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 3,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_void",
+     "arcane-forge:essence_of_the_abyss",
+     "arcane-forge:resonant_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 4,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_void",
+     "arcane-forge:essence_of_the_abyss",
+     "arcane-forge:potent_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 5,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_void",
+     "arcane-forge:essence_of_the_abyss",
+     "arcane-forge:eternal_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   }
+  ],
+  "soul_speed": [
+   {
+    "level": 1,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_void",
+     "arcane-forge:essence_of_momentum",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 2,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_void",
+     "arcane-forge:essence_of_momentum",
+     "arcane-forge:vital_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 3,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_void",
+     "arcane-forge:essence_of_momentum",
+     "arcane-forge:resonant_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   }
+  ],
+  "sweeping_edge": [
+   {
+    "level": 1,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_hunt",
+     "arcane-forge:essence_of_ruin",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 2,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_hunt",
+     "arcane-forge:essence_of_ruin",
+     "arcane-forge:vital_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 3,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_hunt",
+     "arcane-forge:essence_of_ruin",
+     "arcane-forge:resonant_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   }
+  ],
+  "swift_sneak": [
+   {
+    "level": 1,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_guardian",
+     "arcane-forge:essence_of_momentum",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 2,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_guardian",
+     "arcane-forge:essence_of_momentum",
+     "arcane-forge:vital_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 3,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_guardian",
+     "arcane-forge:essence_of_momentum",
+     "arcane-forge:resonant_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   }
+  ],
+  "thorns": [
+   {
+    "level": 1,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_guardian",
+     "arcane-forge:essence_of_ruin",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 2,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_guardian",
+     "arcane-forge:essence_of_ruin",
+     "arcane-forge:vital_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 3,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_guardian",
+     "arcane-forge:essence_of_ruin",
+     "arcane-forge:resonant_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   }
+  ],
+  "unbreaking": [
+   {
+    "level": 1,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_fortune",
+     "arcane-forge:essence_of_endurance",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 2,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_fortune",
+     "arcane-forge:essence_of_endurance",
+     "arcane-forge:vital_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 3,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_fortune",
+     "arcane-forge:essence_of_endurance",
+     "arcane-forge:resonant_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   }
+  ],
+  "wind_burst": [
+   {
+    "level": 1,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_void",
+     "arcane-forge:essence_of_the_storm",
+     null,
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 2,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_void",
+     "arcane-forge:essence_of_the_storm",
+     "arcane-forge:vital_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   },
+   {
+    "level": 3,
+    "shaped": false,
+    "grid": [
+     "minecraft:book",
+     "arcane-forge:arcane_binding_agent",
+     "arcane-forge:shard_of_the_void",
+     "arcane-forge:essence_of_the_storm",
+     "arcane-forge:resonant_arcane_catalyst",
+     null,
+     null,
+     null,
+     null
+    ],
+    "count": 1
+   }
+  ]
+ }
+}
