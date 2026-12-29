@@ -1,4 +1,26 @@
 Copyright (c) 2026 Paul Reitz. All rights reserved.
 
-Arcane Forge (the code, textures and data in this repository) may not be copied,
-modified, redistributed or published without the author's written permission.
+You may download Arcane Forge and use it to play Minecraft, on your own or with
+other people, including on servers. You may share screenshots, videos and streams
+of it, and earn money from them.
+
+Without the author's written permission, you may not:
+
+- upload the mod or any part of it anywhere else (please link to
+  https://github.com/paulreitz/arcane-forge instead)
+- publish changed versions of it
+- use its code, textures or data in other projects
+- sell it
+
+The mod is provided "as is", without warranty of any kind. The author is not
+liable for any damage that comes from using it.
+
+Exceptions
+
+Some files used by the wiki are not covered by the terms above and have their own
+licenses, where they are included:
+
+- wiki/icons and docs/icons/minecraft: Creative Commons Attribution-ShareAlike 4.0
+  (see CREDITS.md and LICENSE.md in those folders)
+- wiki/fonts and docs/fonts: SIL Open Font License 1.1 (see the license files in
+  those folders)
