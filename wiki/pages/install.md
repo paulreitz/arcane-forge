@@ -5,12 +5,14 @@ You need Minecraft Java Edition with [Fabric Loader](https://fabricmc.net/use/in
 3. Download the Arcane Forge jar for that version from the [releases page](https://github.com/paulreitz/arcane-forge/releases).
 4. Put both jars in your `mods` folder and start the game.
 
-For multiplayer, the mod has to be on the server and on every player's game.
+You don't need to install Java to play. The Minecraft launcher comes with it.
+
+For multiplayer, the mod has to be on the server and on every player's game. A dedicated server does need Java installed: Java 25 for Minecraft 26.3, or Java 21 for 1.21.11.
 
 ## Which version do I need?
 
-- **Minecraft 26.3:** needs Java 25 and Fabric Loader 0.19.5 or newer.
-- **Minecraft 1.21.11:** needs Java 21 and Fabric Loader 0.19.2 or newer.
+- **Minecraft 26.3:** Fabric Loader 0.19.5 or newer.
+- **Minecraft 1.21.11:** Fabric Loader 0.19.2 or newer.
 
 The recipes are the same in both.
 
