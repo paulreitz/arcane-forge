@@ -263,7 +263,7 @@ for (const id of listed) if (!items.has(id)) fail(`${id} has no recipe`);
   const fig = (id, label, cls = '') => `<li${cls}><figure>${slot(one(id))}<figcaption>${label}</figcaption></figure></li>`;
   page('index.html', 'Arcane Forge', `<div class="hero"><img src="icons/mod/icon.png" alt=""><div>
 <h1>Arcane Forge</h1>
-<p class="lead">A Fabric mod for Minecraft where you craft the enchanted book you want.</p>
+<p class="lead">A Fabric mod for Minecraft that makes enchanted books craftable.</p>
 <a class="btn" href="install.html">Get the mod</a><a class="btn" href="enchantments/index.html">Find an enchantment</a>
 </div></div>
 <p class="notice">This is a preview release. The mod is still in active development, so some recipes may change.</p>
