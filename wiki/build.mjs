@@ -10,6 +10,9 @@ const OUT = join(ROOT, 'docs');
 const DATA = join(ROOT, 'src/main/resources/data/arcane-forge');
 const ASSETS = join(ROOT, 'src/client/resources/assets/arcane-forge');
 const REPO = 'https://github.com/paulreitz/arcane-forge';
+// Link previews need full addresses. Change this if the wiki ever moves.
+const SITE = 'https://paulreitz.github.io/arcane-forge/';
+const TAGLINE = 'A Fabric mod for Minecraft that adds an enchantment crafting system as an alternative to RNG based enchanting.';
 
 const text = (path) => readFileSync(path, 'utf8').replace(/\r\n/g, '\n');
 const json = (path) => JSON.parse(text(path));
@@ -173,7 +176,8 @@ ${deep ? `<details><summary>Full list of base ingredients</summary>${need(raw(r)
 
 const NAV = [['Enchantments', 'enchantments/'], ['Items', 'items/'], ['Install', 'install.html']];
 
-function page(path, title, body) {
+function page(path, title, description, body) {
+  const url = SITE + path.replace(/index\.html$/, '');
   const depth = path.split('/').length - 1;
   const up = '../'.repeat(depth);
   const nav = NAV.map(([label, to]) => {
@@ -186,6 +190,19 @@ function page(path, title, body) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
+<meta name="description" content="${esc(description)}">
+<link rel="canonical" href="${url}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Arcane Forge">
+<meta property="og:title" content="${esc(title)}">
+<meta property="og:description" content="${esc(description)}">
+<meta property="og:url" content="${url}">
+<meta property="og:image" content="${SITE}social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Arcane Forge: the mod's tome icon above a row of its crafting items">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0e1a25">
 <link rel="icon" href="${up}icons/mod/icon.png">
 <link rel="stylesheet" href="${up}style.css">
 <script src="${up}site.js" defer></script>
@@ -231,7 +248,7 @@ mkdirSync(join(OUT, 'icons/mod'), { recursive: true });
 writeFileSync(join(OUT, '.nojekyll'), '');
 cpSync(join(WIKI, 'icons'), join(OUT, 'icons/minecraft'), { recursive: true });
 cpSync(join(WIKI, 'fonts'), join(OUT, 'fonts'), { recursive: true });
-for (const file of ['style.css', 'site.js']) cpSync(join(WIKI, file), join(OUT, file));
+for (const file of ['style.css', 'site.js', 'social.png']) cpSync(join(WIKI, file), join(OUT, file));
 cpSync(join(ROOT, 'src/main/resources/assets/arcane-forge/icon.png'), join(OUT, 'icons/mod/icon.png'));
 for (const id of items.keys()) if (isMod(id)) cpSync(join(ASSETS, `textures/item/${short(id)}.png`), join(OUT, iconPath(id)));
 for (const file of readdirSync(join(WIKI, 'icons'))) {
@@ -261,9 +278,9 @@ for (const id of listed) if (!items.has(id)) fail(`${id} has no recipe`);
   const { img, slot } = site(0);
   const one = (id) => ingredient(id);
   const fig = (id, label, cls = '') => `<li${cls}><figure>${slot(one(id))}<figcaption>${label}</figcaption></figure></li>`;
-  page('index.html', 'Arcane Forge', `<div class="hero"><img src="icons/mod/icon.png" alt=""><div>
+  page('index.html', 'Arcane Forge', TAGLINE, `<div class="hero"><img src="icons/mod/icon.png" alt=""><div>
 <h1>Arcane Forge</h1>
-<p class="lead">A Fabric mod for Minecraft that adds an enchantment crafting system as an alternative to RNG based enchanting. Craft components from materials gathered across the world and the Nether to create any enchanted book at the level you want.</p>
+<p class="lead">${TAGLINE} Craft components from materials gathered across the world and the Nether to create any enchanted book at the level you want.</p>
 <a class="btn" href="install.html">Get the mod</a><a class="btn" href="enchantments/index.html">Find an enchantment</a>
 </div></div>
 <p class="notice">This is a preview release. The mod is still in active development, so some recipes may change.</p>
@@ -271,8 +288,8 @@ for (const id of listed) if (!items.has(id)) fail(`${id} has no recipe`);
 <ul class="sum">${fig('minecraft:book', 'Book')}${fig(mod('arcane_binding_agent'), 'Binding Agent')}${fig(mod('shard_of_the_guardian'), 'Shard of the Guardian')}${fig(mod('essence_of_clarity'), 'Essence of Clarity')}${fig(mod('eternal_arcane_catalyst'), 'Eternal Catalyst')}<li class="eq"><figure><a class="slot" href="enchantments/sharpness.html#level-5">${img('minecraft:enchanted_book', '', 'Enchanted book')}</a><figcaption>Sharpness V</figcaption></figure></li></ul>
 ${written('home')}`);
 }
-page('install.html', 'Install · Arcane Forge', `<h1>Install</h1>\n${written('install')}`);
-page('credits.html', 'Credits · Arcane Forge', `<h1>Credits</h1>\n${written('credits')}`);
+page('install.html', 'Install · Arcane Forge', 'How to install Arcane Forge for Minecraft 26.3 and 1.21.11.', `<h1>Install</h1>\n${written('install')}`);
+page('credits.html', 'Credits · Arcane Forge', 'Who made Arcane Forge, and where the icons and fonts on its wiki come from.', `<h1>Credits</h1>\n${written('credits')}`);
 
 {
   const { img } = site(1);
@@ -281,7 +298,7 @@ page('credits.html', 'Credits · Arcane Forge', `<h1>Credits</h1>\n${written('cr
   const rows = books.map((b) => `<tr data-gear="${b.group}"><td><a href="${b.slug}.html">${b.name}</a></td><td class="mute">${b.gear}</td><td>${b.max === 1 ? 'I' : `I–${roman(b.max)}`}</td><td>${part(b.shard)}</td><td>${part(b.essence)}</td></tr>`).join('\n');
   const matrix = `<table class="matrix"><thead><tr><th scope="col">Essence \\ Shard</th>${shards.map((s) => `<th scope="col"><a href="../items/${short(s)}.html">${img(s, 'ico')}${label(s)}</a></th>`).join('')}</tr></thead><tbody>
 ${essences.map((e) => `<tr><th scope="row"><a href="../items/${short(e)}.html">${img(e, 'ico')}${label(e)}</a></th>${shards.map((s) => `<td>${books.filter((b) => b.shard === s && b.essence === e).map((b) => `<a href="${b.slug}.html">${b.name}</a>`).join('<br>')}</td>`).join('')}</tr>`).join('\n')}</tbody></table>`;
-  page('enchantments/index.html', 'Enchantments · Arcane Forge', `<h1>Enchantments</h1>
+  page('enchantments/index.html', 'Enchantments · Arcane Forge', `How to craft all ${books.length} enchantments in Arcane Forge, at every level.`, `<h1>Enchantments</h1>
 <p class="lead">All ${books.length} of them, up to their highest level.</p>
 <div class="tools"><label>Search <input id="search" type="search" autocomplete="off"></label>
 <label>Gear <select id="gear"><option value="">Everything</option><option value="armor">Armor</option><option value="melee">Melee weapons</option><option value="ranged">Bows, crossbows and tridents</option><option value="tools">Tools and fishing rods</option></select></label></div>
@@ -295,7 +312,7 @@ ${rows}</tbody></table>
   for (const b of books) {
     const { img: icon, recipe } = site(1);
     const jump = b.max > 1 ? `<nav class="jump" aria-label="Levels">${b.levels.map((r) => `<a href="#level-${r.level}">Level ${roman(r.level)}</a>`).join('')}</nav>` : '';
-    page(`enchantments/${b.slug}.html`, `${b.name} · Arcane Forge`, `<div class="title">${icon('minecraft:enchanted_book')}<h1>${b.name}</h1></div>
+    page(`enchantments/${b.slug}.html`, `${b.name} · Arcane Forge`, `How to craft ${b.name}${b.max > 1 ? ` I to ${roman(b.max)}` : ''} in Arcane Forge. ${b.about}`, `<div class="title">${icon('minecraft:enchanted_book')}<h1>${b.name}</h1></div>
 <p class="lead">${esc(b.about)}</p>
 <p><strong>Goes on:</strong> ${b.gear}. <a href="https://minecraft.wiki/w/${b.name.replace(/ /g, '_')}">More on the Minecraft Wiki</a></p>${jump}
 ${b.levels.map((r) => {
@@ -307,7 +324,7 @@ ${b.levels.map((r) => {
 
 {
   const { img, recipe } = site(1);
-  page('items/index.html', 'Items · Arcane Forge', `<h1>Items</h1>
+  page('items/index.html', 'Items · Arcane Forge', 'How to craft every rod, shard, essence and catalyst in Arcane Forge.', `<h1>Items</h1>
 <p class="lead">Everything you craft on the way to a book.</p>
 ${sections.map(([title, ids]) => `<h2>${title}</h2><ul class="cards">${ids.map((id) => `<li><a href="${short(id)}.html">${img(id, 'm')}${itemName(id)}</a></li>`).join('')}</ul>`).join('\n')}`);
 
@@ -326,7 +343,7 @@ ${sections.map(([title, ids]) => `<h2>${title}</h2><ul class="cards">${ids.map((
       }).join('')}</ul>`;
     }
     const more = id === debris ? `<p><a href="${wikiUrl(id)}">More on the Minecraft Wiki</a></p>` : '';
-    page(`items/${short(id)}.html`, `${itemName(id)} · Arcane Forge`, `<div class="title">${img(id)}<h1>${itemName(id)}</h1></div>${more}
+    page(`items/${short(id)}.html`, `${itemName(id)} · Arcane Forge`, `How to craft ${id === debris ? '' : 'the '}${itemName(id)} in Arcane Forge.`, `<div class="title">${img(id)}<h1>${itemName(id)}</h1></div>${more}
 ${recipe(r, '', itemName(id))}
 ${used ? `<h2>Used in</h2>${used}` : ''}`);
   }

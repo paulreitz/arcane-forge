@@ -103,6 +103,7 @@ The public wiki is plain HTML in `docs/` (served by GitHub Pages), on the newest
 
 - After changing a recipe, item name or item texture, run `node wiki/build.mjs` and commit `docs/` with it.
 - `wiki/pages/*.md` are the written pages, `wiki/enchantments.json` has each enchantment's gear and one-line description, and `wiki/icons/` has the icons for vanilla items (CC BY-SA 4.0, see `CREDITS.md` there). No Mojang textures.
+- `wiki/social.png` is the link preview image, made from `wiki/social.html`. The preview tags use the full address in `SITE` in `build.mjs`.
 - The script stops with an error if an ingredient has no icon, or an item isn't in a section of the Items page.
 
 ## Recipe history
