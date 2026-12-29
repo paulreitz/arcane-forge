@@ -11,7 +11,7 @@
 - **Fabric Loader**: 0.20.1 in dev (`fabric.mod.json` requires >= 0.19.5)
 - **Fabric API**: 0.169.0+26.3
 - **Loom**: `net.fabricmc.fabric-loom` 1.17 (the non-remapping plugin), Gradle 9.6.0
-- **License**: All rights reserved (may be opened up later)
+- **License**: All rights reserved, but people may download and play it (see `LICENSE`)
 
 Paul designs, balances and tests in game; Claude writes the code. Paul builds with `./gradlew build` on his PC.
 

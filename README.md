@@ -43,6 +43,6 @@ Run `./gradlew build`. The jar ends up in `build/libs/`. The `26.3` branch needs
 
 ## License
 
-All rights reserved. See [`LICENSE`](LICENSE). The wiki's Minecraft item icons have their own license, see [`wiki/icons/CREDITS.md`](https://github.com/paulreitz/arcane-forge/blob/26.3/wiki/icons/CREDITS.md).
+You're free to download the mod, play it, and share screenshots and videos of it. Please don't upload it anywhere else or publish changed versions without asking. The full terms are in [`LICENSE`](LICENSE). The wiki's Minecraft item icons have their own license, see [`wiki/icons/CREDITS.md`](https://github.com/paulreitz/arcane-forge/blob/26.3/wiki/icons/CREDITS.md).
 
 Arcane Forge is not an official Minecraft product. It is not approved by or associated with Mojang or Microsoft.
